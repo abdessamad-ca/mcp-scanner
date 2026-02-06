@@ -1,0 +1,30 @@
+{
+  "name": "mcp-scanner",
+  "version": "1.0.0",
+  "description": "Scan your project and get recommended MCP servers with ready-to-paste config",
+  "main": "bin/mcp-scanner.js",
+  "bin": {
+    "mcp-scanner": "./bin/mcp-scanner.js"
+  },
+  "scripts": {
+    "start": "node bin/mcp-scanner.js",
+    "test": "node test/scanner.test.js"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "ai",
+    "cli",
+    "model-context-protocol",
+    "scanner",
+    "developer-tools"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "boxen": "^5.1.2",
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "ora": "^5.4.1"
+  }
+}
